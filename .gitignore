@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build/bin/
+.DS_Store
+*.log
+frontend/dist/
+frontend/node_modules/
