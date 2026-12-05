@@ -17,7 +17,7 @@ func main() {
 	app := NewApp()
 
 	err := wails.Run(&options.App{
-		Title:     "mdreviewer",
+		Title:     "mdviewer",
 		Width:     1440,
 		Height:    920,
 		MinWidth:  860,
@@ -39,7 +39,7 @@ func main() {
 		Mac: &mac.Options{
 			TitleBar: mac.TitleBarHiddenInset(),
 			About: &mac.AboutInfo{
-				Title:   "mdreviewer",
+				Title:   "mdviewer",
 				Message: "写 Markdown，看它成为一篇文档\nGo + Wails + CodeMirror",
 			},
 		},

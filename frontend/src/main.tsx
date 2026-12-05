@@ -14,7 +14,7 @@ document.documentElement.dataset.platform = platform;
 
 // Resolve the saved theme before the first paint to avoid a flash of paper.
 try {
-  const raw = localStorage.getItem("mdreviewer.theme");
+  const raw = localStorage.getItem("mdviewer.theme");
   const theme = raw === "light" || raw === "dark" ? raw : null;
   const dark =
     theme === "dark" ||

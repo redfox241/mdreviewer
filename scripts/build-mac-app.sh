@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build mdreviewer.app without the Wails CLI. Handy for local testing on macOS.
+# Build mdviewer.app without the Wails CLI. Handy for local testing on macOS.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
@@ -10,13 +10,13 @@ echo "→ building frontend"
 echo "→ compiling Go binary"
 mkdir -p build/bin
 CGO_LDFLAGS="-framework UniformTypeIdentifiers" \
-  go build -tags desktop,production -trimpath -o build/bin/mdreviewer .
+  go build -tags desktop,production -trimpath -o build/bin/mdviewer .
 
-APP="build/bin/mdreviewer.app"
+APP="build/bin/mdviewer.app"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 
-cp build/bin/mdreviewer "$APP/Contents/MacOS/mdreviewer"
+cp build/bin/mdviewer "$APP/Contents/MacOS/mdviewer"
 ICONSET="build/bin/appicon.iconset"
 rm -rf "$ICONSET"
 mkdir -p "$ICONSET"
@@ -32,10 +32,10 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-  <key>CFBundleExecutable</key><string>mdreviewer</string>
-  <key>CFBundleIdentifier</key><string>dev.mdreviewer.app</string>
-  <key>CFBundleName</key><string>mdreviewer</string>
-  <key>CFBundleDisplayName</key><string>mdreviewer</string>
+  <key>CFBundleExecutable</key><string>mdviewer</string>
+  <key>CFBundleIdentifier</key><string>dev.mdviewer.app</string>
+  <key>CFBundleName</key><string>mdviewer</string>
+  <key>CFBundleDisplayName</key><string>mdviewer</string>
   <key>CFBundleIconFile</key><string>appicon.icns</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleShortVersionString</key><string>0.1.0</string>

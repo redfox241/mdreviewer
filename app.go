@@ -14,8 +14,8 @@ import (
 
 	wruntime "github.com/wailsapp/wails/v2/pkg/runtime"
 
-	"mdreviewer/internal/files"
-	"mdreviewer/internal/store"
+	"mdviewer/internal/files"
+	"mdviewer/internal/store"
 )
 
 const appVersion = "0.1.0"
@@ -61,7 +61,7 @@ func NewApp() *App {
 	if err != nil || dir == "" {
 		dir = os.TempDir()
 	}
-	cfgDir := filepath.Join(dir, "mdreviewer")
+	cfgDir := filepath.Join(dir, "mdviewer")
 	return &App{cfgDir: cfgDir, store: store.New(cfgDir)}
 }
 
@@ -115,7 +115,7 @@ func (a *App) SetTitle(title string) {
 		return
 	}
 	if strings.TrimSpace(title) == "" {
-		title = "mdreviewer"
+		title = "mdviewer"
 	}
 	wruntime.WindowSetTitle(a.ctx, title)
 }

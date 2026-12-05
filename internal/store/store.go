@@ -17,7 +17,7 @@ type Recent struct {
 	OpenedAt int64  `json:"openedAt"`
 }
 
-// Settings is everything mdreviewer persists between launches. Frontend
+// Settings is everything mdviewer persists between launches. Frontend
 // preferences and backend bookkeeping live together in one small JSON file so
 // users can inspect or delete it without touching their documents.
 type Settings struct {

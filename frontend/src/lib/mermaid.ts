@@ -90,7 +90,7 @@ export async function renderMermaidSVG(
   await ensureTheme(dark);
   const mermaid = await loadMermaid();
   sequence += 1;
-  const { svg } = await mermaid.render(`mdreviewer-mmd-${sequence}`, trimmed);
+  const { svg } = await mermaid.render(`mdviewer-mmd-${sequence}`, trimmed);
   cache.set(key, svg);
   if (cache.size > 60) {
     const first = cache.keys().next().value;

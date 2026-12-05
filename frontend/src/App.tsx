@@ -72,7 +72,7 @@ export function App() {
   useEffect(() => {
     document.documentElement.dataset.theme = dark ? "dark" : "light";
     try {
-      localStorage.setItem("mdreviewer.theme", settings.theme);
+      localStorage.setItem("mdviewer.theme", settings.theme);
     } catch {
       /* ignore */
     }
@@ -85,8 +85,8 @@ export function App() {
 
   useEffect(() => {
     const title = activeTab
-      ? `${activeTab.name}${activeDirty ? " •" : ""} — mdreviewer`
-      : "mdreviewer";
+      ? `${activeTab.name}${activeDirty ? " •" : ""} — mdviewer`
+      : "mdviewer";
     bridge.setWindowTitle(title);
   }, [activeTab?.name, activeDirty]);
 
@@ -200,7 +200,7 @@ export function App() {
   if (!booted) {
     return (
       <div className="boot-screen">
-        <span className="boot-mark">mdreviewer</span>
+        <span className="boot-mark">mdviewer</span>
         <span className="boot-note">正在整理桌面…</span>
       </div>
     );

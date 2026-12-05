@@ -76,7 +76,7 @@ export function TitleBar({
     >
       <div className="brand">
         <BrandMark />
-        <span className="brand-name">mdreviewer</span>
+        <span className="brand-name">mdviewer</span>
       </div>
 
       <div className="titlebar-doc" title={tab?.path ?? undefined}>

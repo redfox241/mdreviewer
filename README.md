@@ -1,4 +1,4 @@
-# mdreviewer
+# mdviewer
 
 一个本地优先的 Markdown 编辑器与校样台：左边是原稿，右边是排好版的成稿。基于 **Go + Wails + React + CodeMirror**，一套代码构建 macOS 与 Windows 桌面应用。
 
@@ -8,7 +8,7 @@
 
 ## 它解决什么
 
-大多数 Markdown 工具要么只负责预览，要么把编辑体验做成一个网页。mdreviewer 把「写」和「读」放在同一个窗口里：原文保持纯文本的确定性，右侧按长文阅读的尺度排版。没有账号，没有云端，不会把稿子传到任何地方。
+大多数 Markdown 工具要么只负责预览，要么把编辑体验做成一个网页。mdviewer 把「写」和「读」放在同一个窗口里：原文保持纯文本的确定性，右侧按长文阅读的尺度排版。没有账号，没有云端，不会把稿子传到任何地方。
 
 ## 功能
 
@@ -82,7 +82,7 @@ make build        # 当前平台
 
 ```bash
 ./scripts/build-mac-app.sh
-open build/bin/mdreviewer.app
+open build/bin/mdviewer.app
 ```
 
 脚本会带上 `desktop,production` 构建标签，并补上 `UniformTypeIdentifiers` 框架。
@@ -116,8 +116,8 @@ make typecheck
 
 只保存偏好与最近文件，不复制文档内容：
 
-- macOS：`~/Library/Application Support/mdreviewer/settings.json`
-- Windows：`%AppData%\mdreviewer\settings.json`
+- macOS：`~/Library/Application Support/mdviewer/settings.json`
+- Windows：`%AppData%\mdviewer\settings.json`
 
 删除这个文件即可恢复首次启动状态。文档本身始终由你选择的路径直接读写，保存采用临时文件 + 重命名，避免写到一半损坏原文件。
 

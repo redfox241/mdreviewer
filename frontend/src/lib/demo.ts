@@ -1,6 +1,6 @@
 import type { DocumentFile, TreeNode } from "./types";
 
-const welcome = `# 欢迎使用 mdreviewer
+const welcome = `# 欢迎使用 mdviewer
 
 这是一个本地优先的 Markdown 编辑器。左边写原稿，右边看它成为一篇文档。
 
@@ -73,7 +73,7 @@ const typography = `# 长文的呼吸
 
 ## 行宽
 
-一行太长，眼睛回到下一行时容易迷路；一行太短，节奏又会被不断打断。中文正文的舒适区通常在 30 到 40 个字之间，西文大约 60 到 75 个字符。mdreviewer 默认按 72 个字符左右排版，你可以在设置里微调。
+一行太长，眼睛回到下一行时容易迷路；一行太短，节奏又会被不断打断。中文正文的舒适区通常在 30 到 40 个字之间，西文大约 60 到 75 个字符。mdviewer 默认按 72 个字符左右排版，你可以在设置里微调。
 
 > 好的版面不会让人注意到版面本身。它只是让阅读顺滑地发生。
 
@@ -166,54 +166,54 @@ $$
 `;
 
 export const demoDocs: Record<string, DocumentFile> = {
-  "/mdreviewer-demo/欢迎.md": {
-    path: "/mdreviewer-demo/欢迎.md",
+  "/mdviewer-demo/欢迎.md": {
+    path: "/mdviewer-demo/欢迎.md",
     name: "欢迎.md",
-    dir: "/mdreviewer-demo",
+    dir: "/mdviewer-demo",
     content: welcome,
   },
-  "/mdreviewer-demo/排版/长文的呼吸.md": {
-    path: "/mdreviewer-demo/排版/长文的呼吸.md",
+  "/mdviewer-demo/排版/长文的呼吸.md": {
+    path: "/mdviewer-demo/排版/长文的呼吸.md",
     name: "长文的呼吸.md",
-    dir: "/mdreviewer-demo/排版",
+    dir: "/mdviewer-demo/排版",
     content: typography,
   },
-  "/mdreviewer-demo/图表与公式.md": {
-    path: "/mdreviewer-demo/图表与公式.md",
+  "/mdviewer-demo/图表与公式.md": {
+    path: "/mdviewer-demo/图表与公式.md",
     name: "图表与公式.md",
-    dir: "/mdreviewer-demo",
+    dir: "/mdviewer-demo",
     content: diagrams,
   },
 };
 
 export const demoTree: TreeNode = {
-  name: "mdreviewer-demo",
-  path: "/mdreviewer-demo",
+  name: "mdviewer-demo",
+  path: "/mdviewer-demo",
   isDir: true,
   children: [
     {
       name: "排版",
-      path: "/mdreviewer-demo/排版",
+      path: "/mdviewer-demo/排版",
       isDir: true,
       children: [
         {
           name: "长文的呼吸.md",
-          path: "/mdreviewer-demo/排版/长文的呼吸.md",
+          path: "/mdviewer-demo/排版/长文的呼吸.md",
           isDir: false,
         },
       ],
     },
     {
       name: "图表与公式.md",
-      path: "/mdreviewer-demo/图表与公式.md",
+      path: "/mdviewer-demo/图表与公式.md",
       isDir: false,
     },
     {
       name: "欢迎.md",
-      path: "/mdreviewer-demo/欢迎.md",
+      path: "/mdviewer-demo/欢迎.md",
       isDir: false,
     },
   ],
 };
 
-export const sampleDoc: DocumentFile = demoDocs["/mdreviewer-demo/欢迎.md"];
+export const sampleDoc: DocumentFile = demoDocs["/mdviewer-demo/欢迎.md"];

@@ -22,9 +22,9 @@ const hasWails =
 
 export const isDesktop = hasWails;
 
-const SETTINGS_KEY = "mdreviewer.browser.settings";
-const DOCS_KEY = "mdreviewer.browser.docs";
-const DEMO_ROOT = "/mdreviewer-demo";
+const SETTINGS_KEY = "mdviewer.browser.settings";
+const DOCS_KEY = "mdviewer.browser.docs";
+const DEMO_ROOT = "/mdviewer-demo";
 
 function readJSON<T>(key: string, fallback: T): T {
   try {

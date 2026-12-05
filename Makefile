@@ -4,7 +4,7 @@ SHELL := /bin/bash
 .PHONY: help install dev build run-local test typecheck clean
 
 help:
-	@echo "mdreviewer"
+	@echo "mdviewer"
 	@echo ""
 	@echo "  make install    安装前端依赖"
 	@echo "  make dev        启动 Wails 开发模式（需要 Wails CLI）"

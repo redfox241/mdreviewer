@@ -153,7 +153,7 @@ func WriteText(path, content string) error {
 	if info, err := os.Stat(path); err == nil {
 		mode = info.Mode().Perm()
 	}
-	tmp, err := os.CreateTemp(dir, ".mdreviewer-*.tmp")
+	tmp, err := os.CreateTemp(dir, ".mdviewer-*.tmp")
 	if err != nil {
 		return err
 	}

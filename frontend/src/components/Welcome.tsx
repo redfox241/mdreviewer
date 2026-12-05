@@ -84,7 +84,7 @@ export function Welcome({
             阅读才是成稿。
           </h1>
           <p className="welcome-lede">
-            mdreviewer 把左边的纯文本，排成右边可以读很久的页面。
+            mdviewer 把左边的纯文本，排成右边可以读很久的页面。
             不登录，不上传，所有文件都留在你自己的磁盘上。
           </p>
         </div>

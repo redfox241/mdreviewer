@@ -74,7 +74,7 @@ interface StoreState {
   revealPath: (path: string) => void;
 }
 
-const SPLIT_KEY = "mdreviewer.splitRatio";
+const SPLIT_KEY = "mdviewer.splitRatio";
 
 function initialSettings(): AppSettings {
   return {

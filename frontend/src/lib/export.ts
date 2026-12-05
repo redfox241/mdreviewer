@@ -52,7 +52,7 @@ export async function exportStandaloneHTML(
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="generator" content="mdreviewer" />
+<meta name="generator" content="mdviewer" />
 <title>${escapeHtml(options.title)}</title>
 <style>
 ${tokensCss}

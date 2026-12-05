@@ -236,7 +236,7 @@ export function SettingsPanel({
       </div>
 
       <div className="popover-foot">
-        <span>mdreviewer {version || "0.1.0"}</span>
+        <span>mdviewer {version || "0.1.0"}</span>
         <button
           type="button"
           className="config-link"
